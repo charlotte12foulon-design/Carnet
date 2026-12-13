@@ -1,7 +1,7 @@
 // Service worker : met l'appli en cache pour l'ouvrir sans réseau.
 // Nouvelle version = nouveau nom de cache ; elle s'active seulement quand la personne
 // touche « Mettre à jour » (jamais pendant une séance).
-const CACHE = 'carnet-39df96910f';
+const CACHE = 'carnet-302842d479';
 const FICHIERS = ["./","fonts/cormorant-600.woff2","fonts/inter.woff2","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","manifest.webmanifest","menu-crous.json","zxing.js"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FICHIERS)));
