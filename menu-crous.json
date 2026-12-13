@@ -1,0 +1,23 @@
+{
+ "restaurant": "(S)pace' Campus – Resto U', Crous Bordeaux-Aquitaine",
+ "source": "https://www.crous-bordeaux.fr/restaurant/space-campus-resto-u/",
+ "maj": "2026-12-09",
+ "note": "Menu repris d'un résumé de la page du Crous ; macros estimées.",
+ "jours": {
+  "2026-12-10": [
+   {"nom": "Couscous merguez et poulet, semoule aux raisins", "lignes": [["Crous – couscous merguez poulet (assiette)", 1]]},
+   {"nom": "Colombo de légumes (végétarien), semoule", "lignes": [["Crous – plat végétarien + féculent + légumes", 1]]},
+   {"nom": "Entrée : salade de thon ou chou", "lignes": [["Crous – entrée crudités", 1]]},
+   {"nom": "Soupe de légumes", "lignes": [["Crous – soupe de légumes", 1]]},
+   {"nom": "Jambon blanc", "lignes": [["Crous – charcuterie (jambon, chorizo)", 1]]}
+  ],
+  "2026-12-11": [
+   {"nom": "Merlu aux épices, spaghettis, carottes", "lignes": [["Crous – plat viande ou poisson + féculent + légumes", 1]]},
+   {"nom": "Merlu aux épices, frites, carottes", "lignes": [["Crous – portion de viande ou poisson", 1], ["Crous – portion de frites", 1], ["Crous – portion de légumes", 1]]},
+   {"nom": "Œufs florentine (végétarien)", "lignes": [["Crous – plat végétarien + féculent + légumes", 1]]},
+   {"nom": "Entrée : salade de pois chiches ou de pâtes", "lignes": [["Crous – entrée féculent (taboulé, pâtes, riz, pois chiches)", 1]]},
+   {"nom": "Soupe de légumes", "lignes": [["Crous – soupe de légumes", 1]]}
+  ]
+ },
+ "desserts": ["Crous – yaourt", "Crous – compote", "Crous – salade de fruits", "Crous – crème dessert chocolat", "Crous – fruit"]
+}
